@@ -1,0 +1,36 @@
+=== student:BIVT-23-SP-2:14:timetable ===
+Type: list
+Architecture
+MRPO
+English
+
+=== student:BIVT-23-SP-2:14:info ===
+Type: hash
+name
+Ignatova Maria Evgenievna (update test)
+age
+20
+email
+m2310204@edu.misis.ru
+
+=== student:BIVT-23-SP-2:14:tasks_w_priority ===
+Type: zset
+english
+4
+ML1
+10
+lab2
+15
+
+=== student:BIVT-23-SP-2:14 ===
+Type: string
+Ignatova Maria Evgenievna
+
+=== student:BIVT-23-SP-2:14:skills ===
+Type: set
+Postman
+Spring Boot
+Docker
+Java
+Redis
+
